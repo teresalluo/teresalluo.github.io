@@ -1,5 +1,33 @@
 <!doctype html>
 <html lang="en">
+
+<style>
+    .pub-tag {
+        display: inline-block;
+        margin-left: 0.55em;
+        padding: 0.16em 0.68em;
+        border-radius: 999px;
+        font: 600 0.78rem/1.35 system-ui, sans-serif;
+        vertical-align: middle;
+    }
+
+    /* Manor Blue */
+    .pub-tag.education {
+        background-color: #AEB7C2;
+        color: #ffffff;
+    }
+
+    /* Light Sage Green */
+    .pub-tag.psychology {
+        background-color: #C3D3C0;
+        color: #284232;
+    }
+
+    span.pub-title:hover {
+        color: var(--accent);
+    }
+</style>
+
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -50,21 +78,34 @@
         <h2 class="section-title">Papers</h2>
         <div class="pubs">
 
-            <!-- <div class="pub">
-                <a class="pub-title" href="#"><span class="tbd">[Title]</span>: Thought Process Evaluation</a>
-                <div class="pub-authors"><span class="me">Teresa Luo</span>, <span class="tbd">[co-authors]</span></div>
-                <div class="pub-venue">Manuscript in preparation</div>
-            </div> -->
+              <div class="pub">
+                <span class="pub-title">
+                    It’s the thought that counts: Perceptions of automatic versus reflective reasoning drive social evaluation across domains
+                    <span class="pub-tag psychology">psychology</span>
+                </span>
+                <div class="pub-authors"> Ilona Bass, <span class="me">Teresa Luo</span>, Anat Perry, Tomer Ullman</div>
+                <div class="pub-venue">Manuscript in submission</div>
+            </div>
 
             <div class="pub">
-                <a class="pub-title" href="https://arxiv.org/abs/2611.13237" target="_blank" rel="noopener">Understanding Computing Instructors' Perceptions of Student Sense of Belonging</a>
+                <a class="pub-title"
+                   href="https://arxiv.org/abs/2611.13237"
+                   target="_blank" rel="noopener">
+                    Understanding Computing Instructors' Perceptions of Student Sense of Belonging
+                    <span class="pub-tag education">education</span>
+                </a>
                 <div class="pub-authors">Ritesh Kanchi*, <span class="me">Teresa Luo*</span>, Sam Grunebaum, Alex Oesterling</div>
                 <div class="pub-venue">SIGCSE TS 2027</div>
                 <div class="pub-links"><a href="https://arxiv.org/pdf/2611.13237" target="_blank" rel="noopener">paper</a></div>
             </div>
 
             <div class="pub">
-                <a class="pub-title" href="https://doi.org/10.1145/3770762.3772665" target="_blank" rel="noopener">When Support Isn't Enough: Understanding and Redesigning Student Support Systems in Large Computing Courses</a>
+                <a class="pub-title"
+                   href="https://doi.org/10.1145/3770762.3772665"
+                   target="_blank" rel="noopener">
+                    When Support Isn't Enough: Understanding and Redesigning Student Support Systems in Large Computing Courses
+                    <span class="pub-tag education">education</span>
+                </a>
                 <div class="pub-authors"><span class="me">Teresa Luo</span>, Chenkun Sheng, Lisa Yan</div>
                 <div class="pub-venue">SIGCSE TS 2026</div>
                 <div class="pub-links">
@@ -82,7 +123,12 @@
         <div class="pubs">
 
             <div class="pub">
-                <a class="pub-title" href="https://doi.org/10.1145/3641555.3705258" target="_blank" rel="noopener">Supporting Students at Scale: Profiling Student Behaviors on Usage and Impact of the Student Support System</a>
+                <a class="pub-title"
+                   href="https://doi.org/10.1145/3641555.3705258"
+                   target="_blank" rel="noopener">
+                    Supporting Students at Scale: Profiling Student Behaviors on Usage and Impact of the Student Support System
+                    <span class="pub-tag education">education</span>
+                </a>
                 <div class="pub-authors"><span class="me">Teresa Luo</span>, Chenkun Sheng, Lisa Yan</div>
                 <div class="pub-venue">SIGCSE TS 2025</div>
                 <div class="pub-links">
